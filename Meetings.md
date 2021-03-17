@@ -17,4 +17,5 @@
 * **SESSION 2** 
 
     * Description : Δημιουργία βασικής δομής του πρότζεκτ
-    * [Session plan 2 :](https://github.com/kostantinoskontos/adopse/blob/main/%CE%A3%CE%A5%CE%9D%CE%91%CE%9D%CE%A4%CE%97%CE%A3%CE%97%2017-03-2021-.pdf)
+    * [Session plan 2 ](https://github.com/kostantinoskontos/adopse/blob/main/%CE%A3%CE%A5%CE%9D%CE%91%CE%9D%CE%A4%CE%97%CE%A3%CE%97%2017-03-2021-.pdf)
+    * [Sesssion results]() 

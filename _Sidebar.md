@@ -8,7 +8,7 @@
 
 * [Meetings](https://github.com/dyka3773/adopse/wiki/Meetings)
 
-* [Planner, Functional Requirments and Work Packages](https://github.com/dyka3773/adopse/wiki/Planner-Functional-Requirments-and-Work-Packages)
+* [Planner, Functional Requirments and Work Packages](https://docs.google.com/spreadsheets/d/1dlD-Fxbhl7oVBYdBvqSwdmxV9EAqz0kqcSX8wgDET7o/edit#gid=0)
 
 * [Research](https://github.com/dyka3773/adopse/wiki/RESEARCH)
 

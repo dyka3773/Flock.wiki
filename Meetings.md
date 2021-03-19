@@ -9,7 +9,7 @@
 * **SESSION 1** 
 
     * Description : Γνωριμία της ομάδας και συζήτηση του πρόζεκτ
-    * [RESULTS](https://docs.google.com/document/d/14c5Fg6tg-4SdSo1_5jMcLAovpZ8CZo6L/edit)
+    * [session results](https://docs.google.com/document/d/14c5Fg6tg-4SdSo1_5jMcLAovpZ8CZo6L/edit)
 
 
 17/03/2021

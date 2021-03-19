@@ -1,1 +1,1 @@
-* [Role assignment - Functional requirments - Work packages](https://docs.google.com/spreadsheets/d/1dlD-Fxbhl7oVBYdBvqSwdmxV9EAqz0kqcSX8wgDET7o/edit#gid=0)
+* [Planner - Functional requirments - Work packages](https://docs.google.com/spreadsheets/d/1dlD-Fxbhl7oVBYdBvqSwdmxV9EAqz0kqcSX8wgDET7o/edit#gid=0)

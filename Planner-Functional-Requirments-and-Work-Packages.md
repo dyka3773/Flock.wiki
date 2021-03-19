@@ -1,0 +1,1 @@
+* [Role assignment - Functional requirments - Work packages](https://docs.google.com/document/d/1KdllrBLkHv35dqb4tRMFpaYOx76gGUlJ/edit)

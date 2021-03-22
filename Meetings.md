@@ -1,6 +1,6 @@
  ### This some information about our meetings!
 
-> we have meeting every wednesday at 9pm
+> we have team meeting every wednesday at 9pm
 
 ***
 

@@ -6,7 +6,7 @@
 
 07/03/2021
 
-* **SESSION 1** 
+* **TEAM SESSION 1** 
 
     * Description : Γνωριμία της ομάδας και συζήτηση του πρόζεκτ
     * [Session results](https://docs.google.com/document/d/14c5Fg6tg-4SdSo1_5jMcLAovpZ8CZo6L/edit)
@@ -14,8 +14,25 @@
 
 17/03/2021
 
-* **SESSION 2** 
+* **TEAM SESSION 2** 
 
     * Description : Δημιουργία βασικής δομής του πρότζεκτ
     * [Session plan 2 ](https://github.com/kostantinoskontos/adopse/blob/main/%CE%A3%CE%A5%CE%9D%CE%91%CE%9D%CE%A4%CE%97%CE%A3%CE%97%2017-03-2021-.pdf)
     * [Sesssion results](https://docs.google.com/document/d/1KdllrBLkHv35dqb4tRMFpaYOx76gGUlJ/edit) 
+
+
+21/03/2021
+
+* **UX SESSION 1** 
+
+    * Description : Δημιουργία αρχικού mock-up
+    * [Μock-up results](https://drive.google.com/drive/u/1/folders/18rGIL3OVz1vKlM2yjCYL7LSbnO3vwyPb) 
+    * [Sesssion results](https://docs.google.com/document/d/1jid8d1y8jJXG5EgHx354M9PwTGjYC1nW/edit) 
+
+24/03/2021
+
+* **TEAM SESSION 3** 
+
+    * Description : Δημιουργία της έκδοσης 1.0
+    * [Session plan 3 ]
+    * [Sesssion results] 

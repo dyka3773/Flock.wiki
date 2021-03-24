@@ -34,5 +34,5 @@
 * **TEAM SESSION 3** 
 
     * Description : Δημιουργία της έκδοσης 1.0
-    * [Session plan 3 ]
+    * [Session plan 3 ](https://docs.google.com/document/d/1VcP822tmoc9mtD7HrueyKgukxhdmUMBo/edit)
     * [Sesssion results] 

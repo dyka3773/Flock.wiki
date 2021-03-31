@@ -43,4 +43,4 @@
 
     * Description : Δημιουργία της έκδοσης 1.0 - συνέχεια
     * [Session plan 4 ](https://docs.google.com/document/d/1PDGtEHtVKPgMvcyGmZW8pblZjuyNLpjoDRTtjG6Sw1Y/edit)
-    * [Sesssion results]()
+    * [Sesssion results](https://docs.google.com/document/d/19bOh4ExjJ-xiwozDB7WmZ0babwduT386/edit)

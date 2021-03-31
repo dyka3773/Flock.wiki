@@ -36,3 +36,11 @@
     * Description : Δημιουργία της έκδοσης 1.0
     * [Session plan 3 ](https://docs.google.com/document/d/1VcP822tmoc9mtD7HrueyKgukxhdmUMBo/edit)
     * [Sesssion results](https://docs.google.com/document/d/1KdllrBLkHv35dqb4tRMFpaYOx76gGUlJ/edit)
+
+31/03/2021
+
+* **TEAM SESSION 4** 
+
+    * Description : Δημιουργία της έκδοσης 1.0 - συνέχεια
+    * [Session plan 4 ]()
+    * [Sesssion results]()

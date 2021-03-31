@@ -42,5 +42,5 @@
 * **TEAM SESSION 4** 
 
     * Description : Δημιουργία της έκδοσης 1.0 - συνέχεια
-    * [Session plan 4 ]()
+    * [Session plan 4 ](https://docs.google.com/document/d/1PDGtEHtVKPgMvcyGmZW8pblZjuyNLpjoDRTtjG6Sw1Y/edit)
     * [Sesssion results]()

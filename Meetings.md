@@ -44,3 +44,10 @@
     * Description : Δημιουργία της έκδοσης 1.0 - συνέχεια
     * [Session plan 4 ](https://docs.google.com/document/d/1PDGtEHtVKPgMvcyGmZW8pblZjuyNLpjoDRTtjG6Sw1Y/edit)
     * [Sesssion results](https://docs.google.com/document/d/19bOh4ExjJ-xiwozDB7WmZ0babwduT386/edit)
+
+01/04/2021
+
+* **UX SESSION 2** 
+
+    * Description : Διόρθωση και ολοκλήρωση mock-ups σε συνεργασία με το front-end
+    * [Sesssion results](https://docs.google.com/document/d/1z6b4B9LxOcLs0Yb7sJYxE30s1EavFLH8/edit) 

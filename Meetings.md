@@ -58,4 +58,4 @@
 
     * Description : Δημιουργία της έκδοσης 1.0 - συνέχεια
     * [Session plan 5 ](https://docs.google.com/document/d/13aRxLPw2A9If7_XrusMDugt_dwFEpoNJFRyqKLSOUtY/edit)
-    * [Sesssion results]
+    * [Sesssion results](https://docs.google.com/document/d/1-qK5PweBTKEYO6PXa7uoa-si7pKjK95PGU9BDoakzTc/edit#heading=h.lu33oiqst4se)

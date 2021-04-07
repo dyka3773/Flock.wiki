@@ -51,3 +51,11 @@
 
     * Description : Διόρθωση και ολοκλήρωση mock-ups σε συνεργασία με το front-end
     * [Sesssion results](https://docs.google.com/document/d/1z6b4B9LxOcLs0Yb7sJYxE30s1EavFLH8/edit) 
+
+07/04/2021
+
+* **TEAM SESSION 5** 
+
+    * Description : Δημιουργία της έκδοσης 1.0 - συνέχεια
+    * [Session plan 5 ](https://docs.google.com/document/d/13aRxLPw2A9If7_XrusMDugt_dwFEpoNJFRyqKLSOUtY/edit)
+    * [Sesssion results]

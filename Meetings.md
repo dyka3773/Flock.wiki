@@ -65,5 +65,5 @@
 * **TEAM SESSION 6** 
 
     * Description : Δημιουργία της έκδοσης 1.0 - συνέχεια
-    * [Session plan 6 ]()
+    * [Session plan 6 ](https://docs.google.com/document/d/1aVglMxrKoXQ4LByAYEJWTrdLUQxOXUvw47ix_u3TNhQ/edit)
     * [Sesssion results]()

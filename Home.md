@@ -10,7 +10,7 @@ Welcome to the adopse project wiki!
 
 * [Meetings](https://github.com/dyka3773/adopse/wiki/Meetings)
 
-* [Planner, Functional Requirments and Work Packages](https://docs.google.com/spreadsheets/d/1dlD-Fxbhl7oVBYdBvqSwdmxV9EAqz0kqcSX8wgDET7o/edit#gid=0)
+* [Planner, Functional Requirments and Work Packages](https://docs.google.com/spreadsheets/d/1dlD-Fxbhl7oVBYdBvqSwdmxV9EAqz0kqcSX8wgDET7o/edit#gid=384097116)
 
 * [Research](https://github.com/dyka3773/adopse/wiki/RESEARCH)
 

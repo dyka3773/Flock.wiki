@@ -67,3 +67,10 @@
     * Description : Δημιουργία της έκδοσης 1.0 - συνέχεια
     * [Session plan 6 ](https://docs.google.com/document/d/1aVglMxrKoXQ4LByAYEJWTrdLUQxOXUvw47ix_u3TNhQ/edit)
     * [Sesssion results](https://docs.google.com/document/d/1Czl9GRNN-SMQOaAWhY10eakBtqzJa62I87FnsCB0gtk/edit)
+
+19/04/2021
+
+* **UX SESSION 3** 
+
+    * Description : Συζήτηση για group page
+    * [Sesssion results](https://docs.google.com/document/d/1OR-kB0pUL2BK5N4qenIoIl7NT9fWkUOd_luXgnFO-IU/edit) 

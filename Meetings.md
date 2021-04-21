@@ -81,4 +81,4 @@
 
     * Description : Δημιουργία της έκδοσης 1.0 - συνέχεια
     * [Session plan 7 ](https://docs.google.com/document/d/10myp1CR5Zcm6LIzvyIBOLlac2l18xGKJV-1qDAK4Xus/edit)
-    * [Sesssion results]()
+    * [Sesssion results](https://docs.google.com/document/d/1edU7yU-uAY52MhwKsOslzNtOzzrWFL5lFgcLem9pzvQ/edit)

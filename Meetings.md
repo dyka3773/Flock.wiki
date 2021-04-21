@@ -74,3 +74,11 @@
 
     * Description : Συζήτηση για group page
     * [Sesssion results](https://docs.google.com/document/d/1OR-kB0pUL2BK5N4qenIoIl7NT9fWkUOd_luXgnFO-IU/edit) 
+
+21/04/2021
+
+* **TEAM SESSION 7** 
+
+    * Description : Δημιουργία της έκδοσης 1.0 - συνέχεια
+    * [Session plan 7 ](https://docs.google.com/document/d/10myp1CR5Zcm6LIzvyIBOLlac2l18xGKJV-1qDAK4Xus/edit)
+    * [Sesssion results]()

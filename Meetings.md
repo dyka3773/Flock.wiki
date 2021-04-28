@@ -41,7 +41,7 @@
 
 * **TEAM SESSION 4** 
 
-    * Description : Δημιουργία της έκδοσης 1.0 - συνέχεια
+    * Description : Δημιουργία της έκδοσης 0.0 - συνέχεια
     * [Session plan 4 ](https://docs.google.com/document/d/1PDGtEHtVKPgMvcyGmZW8pblZjuyNLpjoDRTtjG6Sw1Y/edit)
     * [Sesssion results](https://docs.google.com/document/d/19bOh4ExjJ-xiwozDB7WmZ0babwduT386/edit)
 
@@ -56,7 +56,7 @@
 
 * **TEAM SESSION 5** 
 
-    * Description : Δημιουργία της έκδοσης 1.0 - συνέχεια
+    * Description : Δημιουργία της έκδοσης 0.0 - συνέχεια
     * [Session plan 5 ](https://docs.google.com/document/d/13aRxLPw2A9If7_XrusMDugt_dwFEpoNJFRyqKLSOUtY/edit)
     * [Sesssion results](https://docs.google.com/document/d/1-qK5PweBTKEYO6PXa7uoa-si7pKjK95PGU9BDoakzTc/edit#heading=h.lu33oiqst4se)
 
@@ -64,7 +64,7 @@
 
 * **TEAM SESSION 6** 
 
-    * Description : Δημιουργία της έκδοσης 1.0 - συνέχεια
+    * Description : Δημιουργία της έκδοσης 0.0 - συνέχεια
     * [Session plan 6 ](https://docs.google.com/document/d/1aVglMxrKoXQ4LByAYEJWTrdLUQxOXUvw47ix_u3TNhQ/edit)
     * [Sesssion results](https://docs.google.com/document/d/1Czl9GRNN-SMQOaAWhY10eakBtqzJa62I87FnsCB0gtk/edit)
 
@@ -79,6 +79,15 @@
 
 * **TEAM SESSION 7** 
 
-    * Description : Δημιουργία της έκδοσης 1.0 - συνέχεια
+    * Description : Δημιουργία της έκδοσης 0.0 - συνέχεια
     * [Session plan 7 ](https://docs.google.com/document/d/10myp1CR5Zcm6LIzvyIBOLlac2l18xGKJV-1qDAK4Xus/edit)
     * [Sesssion results](https://docs.google.com/document/d/1edU7yU-uAY52MhwKsOslzNtOzzrWFL5lFgcLem9pzvQ/edit)
+
+
+28/04/2021
+
+* **TEAM SESSION 8** 
+
+    * Description : TESTING έκδοσης 0.0
+    * [Session plan 8 ]()
+    * [Sesssion results]()

@@ -89,5 +89,5 @@
 * **TEAM SESSION 8** 
 
     * Description : TESTING έκδοσης 0.0
-    * [Session plan 8 ]()
+    * [Session plan 8 ](https://docs.google.com/document/d/13aRxLPw2A9If7_XrusMDugt_dwFEpoNJFRyqKLSOUtY/edit)
     * [Sesssion results]()

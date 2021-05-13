@@ -1,13 +1,13 @@
 # API Documentation
 ### Table of Content:
 - [Controllers](#Controllers)
-  - [AccountController.cs](#AccountController.cs)
-  - [BusinessPersonalController.cs](#BusinessPersonalController.cs)
-  - [CampaignController.cs](#CampaignController.cs)
-  - [CompanyController.cs](#CompanyController.cs)
-  - [ContactController.cs](#ContactController.cs)
+  - [AccountController.cs](#AccountsController.cs)
+  - [BusinessPersonalController.cs](#BusinessPersonalsController.cs)
+  - [CampaignController.cs](#CampaignsController.cs)
+  - [CompanyController.cs](#CompanysController.cs)
+  - [ContactController.cs](#ContactsController.cs)
   - [DBConnection.cs](#DBConnection.cs)
-  - [GroupController.cs](#GroupController.cs)
+  - [GroupController.cs](#GroupsController.cs)
 - [Email](#Email)
   - [EmailService.cs](#EmailService.cs)
 - [Exception](#Exception)
@@ -28,7 +28,7 @@
 This folder contains all the Controllers for every `GET`, `POST`, `PUT` and `DELETE`, and the connection to the Database
 
 
-### AccountController.cs
+### AccountsController.cs
 This module contains the `GET` Http Requests for ApiController of Accounts
 
 ### `login(string email, string password)`
@@ -73,7 +73,7 @@ int id - An integer that contains the Account ID
 #### *Returns*
 returnAcc object
 
-### BusinessPersonalController.cs
+### BusinessPersonalsController.cs
 This module contains the `POST` and `PUT` Http Requests of the ApiController for the Business and Personal type of Accounts
 
 ### `Post(BusinessPersonal bp)`
@@ -93,7 +93,7 @@ int aid - An integer that contains the Account ID
 #### *Returns*
 ActionResult result which can either be a BadRequest, either Ok()
 
-### CampaignController.cs
+### CampaignsController.cs
 This module contains the `GET`, `POST`, `PUT` and `DELETE` Http Requests for ApiController of Accounts
 ### `GetNumOfPages(int aid, string query, int numOfRows, int gid)`
 #### *Description*
@@ -178,16 +178,17 @@ List<int> C - A list of integers, that contains the IDs that will be deleted
 aid - An integer that contains the Account ID
 #### *Returns*
 ActionResult result which can either be a BadRequest, either Ok()
-### CompanyController.cs
+
+### CompaniesController.cs
 This module contains the `POST` and `PUT` Http Requests of the ApiController for the Company type of Accounts
 
-### ContactController.cs
+### ContactsController.cs
 This module contains the `GET`, `POST`, `PUT` and `DELETE` Http Requests for ApiController of Accounts
 
 ### DBConnection.cs
 This module contains the `GET`, `POST`, `PUT` and `DELETE` Http Requests for ApiController of Accounts
 
-### GroupController.cs
+### GroupsController.cs
 This module contains the `GET`, `POST`, `PUT` and `DELETE` Http Requests for ApiController of Accounts
 
 ## Email

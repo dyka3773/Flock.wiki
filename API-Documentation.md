@@ -48,12 +48,136 @@ aid - An integer that contains the Account ID
 #### *Returns*
 accounts.getFields() object
 
+### `GetBasic(int aid)`
+#### *Description*
+This method calls the `getAccDetails` method from the Database. Then, an Account type Object is made, calling the getAccountFactory().
+#### *Parameters*
+aid - An integer that contains the Account ID
+#### *Returns*
+accounts.getBasicInfo() object
+
+### `Get(int id)`
+#### *Description*
+This method calls the `getAccDetails` method from the Database. Then, an Account type Object is made, calling the getAccountFactory().
+#### *Parameters*
+aid - An integer that contains the Account ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok(account)
+
+### `getAccountFactory(MySqlDataReader reader, int id)`
+#### *Description*
+This method, depending on the `type` that is given from the Database, creates a `Company` or a `BusinessPersonal` type of Account
+#### *Parameters*
+MySqlDataReader reader - Provides the connection to the database
+int id - An integer that contains the Account ID
+#### *Returns*
+returnAcc object
+
 ### BusinessPersonalController.cs
 This module contains the `POST` and `PUT` Http Requests of the ApiController for the Business and Personal type of Accounts
 
+### `Post(BusinessPersonal bp)`
+#### *Description*
+This method calls the `addBusiness_Personal` form the Database
+#### *Parameters*
+BusinessPersonal bp - An object that contains the parameters given from the Front-End
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
+
+### `Put(int aid, BusinessPersonal bp)`
+#### *Description*
+This method, depending on the `type` that is given from the Database, creates a `Company` or a `BusinessPersonal` type of Account
+#### *Parameters*
+BusinessPersonal bp - An object that contains the parameters given from the Front-End
+int aid - An integer that contains the Account ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
+
 ### CampaignController.cs
 This module contains the `GET`, `POST`, `PUT` and `DELETE` Http Requests for ApiController of Accounts
+### `GetNumOfPages(int aid, string query, int numOfRows, int gid)`
+#### *Description*
+This method calls the `addBusiness_Personal` form the Database, then sends the created object
+#### *Parameters*
+aid - An integer that contains the Account ID
+query - 
+numOfRows - An integer that contains the number of Rows
+gid - An integer that contains the Group ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok(dec)
 
+### `Get(int aid, int pageNum, string query, int numOfRows, int gid)`
+#### *Description*
+This method calls the `getCamps` form the Database, then calls the components of the Campaigns
+#### *Parameters*
+aid - An integer that contains the Account ID
+pageNum - An integer that contains the number of Pages
+query - 
+numOfRows - An integer that contains the number of Rows
+gid - An integer that contains the Group ID
+#### *Returns*
+ActionResult result which can either be a null, or Ok(campaigns)
+
+### `getCampFromCaid(int caid)`
+#### *Description*
+This method calls the `getCamps` form the Database, then calls the components of a certain Campaign
+#### *Parameters*
+int caid - An integer that contains the CampaignID
+#### *Returns*
+camp Object which can either be a BadRequest, or contains a campaign
+
+### `Post(Campaign camp, int aid, int gid)`
+#### *Description*
+This method calls the `addCampaign` form the Database
+#### *Parameters*
+Campaign camp - An object that contains the parameters given from the Front-End
+aid - An integer that contains the Account ID
+gid - An integer that contains the Group ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, or Ok() with the id
+
+### `sendCampaign(int caid)`
+#### *Description*
+This method creates a new EmailService type Object, then calls EmailerHelper.addEmail 
+#### *Parameters*
+int caid - An integer that contains the CampaignID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
+
+### `sendCampaignOnce(int caid)`
+#### *Description*
+This method creates a new EmailService type Object, then calls EmailerHelper.addEmail, so the email can be send once
+#### *Parameters*
+int caid - An integer that contains the CampaignID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
+
+### `Put(int aid, Campaign camp)`
+#### *Description*
+This method calls the `editCampaign` form the Database
+#### *Parameters*
+Campaign camp - An object that contains the parameters given from the Front-End
+aid - An integer that contains the Account ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
+
+### `Delete(int id, Campaign camp)`
+#### *Description*
+This method calls the `deleteCamp` form the Database
+#### *Parameters*
+Campaign camp - An object that contains the parameters given from the Front-End
+aid - An integer that contains the Account ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
+
+### `multipleDelete(List<int> C, int aid)`
+#### *Description*
+This method calls the `addBusiness_Personal` form the Database, then sends to it the created object
+#### *Parameters*
+List<int> C - A list of integers, that contains the IDs that will be deleted
+aid - An integer that contains the Account ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
 ### CompanyController.cs
 This module contains the `POST` and `PUT` Http Requests of the ApiController for the Company type of Accounts
 

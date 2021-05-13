@@ -349,30 +349,31 @@ ActionResult result which can either be a BadRequest, either Ok()
 
 
 ## Exception
-This module contains the exceptions for the base program
-The Custom Exceptions that were used are
-* GeneralException
-* MultiplePostException
-* CampaignIsNullException
+This folder contains the exceptions for the base program
+### Except.cs
+The Custom Exceptions that were used from the `Except.cs`
+* `GeneralException`
+* `MultiplePostException`
+* `CampaignIsNullException`
 
 ## Models
 This folder contains all the Models that are used from the program
-### Account
-It contains the getters and setters for every aspect of the Accounts and the Object getBasicInfo()
+### Account.cs
+It contains the getters and setters for every aspect of the Accounts and the Object `getBasicInfo()`
 
-### BusinessPersonal
-It contains the getters and setters for every aspect of the Business Personal type of Accounts and the Object getFields()
+### BusinessPersonal.cs
+It contains the getters and setters for every aspect of the Business Personal type of Accounts and the Object `getFields()`
 
-### Campaign
-It contains the getters and setters for every aspect of the Campaign and the method ToString()
+### Campaign.cs
+It contains the getters and setters for every aspect of the Campaign and the method `ToString()`
 
-### Company
-It contains the getters and setters for every aspect of the Company type of Accounts and the Object getFields()
+### Company.cs
+It contains the getters and setters for every aspect of the Company type of Accounts and the Object `getFields()`
 
-### Contact
-It contains the getters and setters for every aspect of the Contact and the method ToString()
+### Contact.cs
+It contains the getters and setters for every aspect of the Contact and the method `ToString()`
 
-### Contact
+### Group.cs
 It contains the getters and setters for every aspect of the Group
 
 ## Schedulers

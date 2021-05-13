@@ -95,9 +95,10 @@ ActionResult result which can either be a BadRequest, either Ok()
 
 ### CampaignsController.cs
 This module contains the `GET`, `POST`, `PUT` and `DELETE` Http Requests for ApiController of Accounts
+
 ### `GetNumOfPages(int aid, string query, int numOfRows, int gid)`
 #### *Description*
-This method calls the `addBusiness_Personal` form the Database, then sends the created object
+This method calls the `numOfPagesInCamps` form the Database
 #### *Parameters*
 aid - An integer that contains the Account ID
 query - 
@@ -202,11 +203,124 @@ ActionResult result which can either be a BadRequest, either Ok()
 ### ContactsController.cs
 This module contains the `GET`, `POST`, `PUT` and `DELETE` Http Requests for ApiController of Accounts
 
+### `GetNumOfPages(int aid, string query, int numOfRows, int gid)`
+#### *Description*
+This method calls the `numOfPagesInConts` form the Database
+#### *Parameters*
+aid - An integer that contains the Account ID
+query - 
+numOfRows - An integer that contains the number of Rows
+gid - An integer that contains the Group ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok(dec)
+
+### `Get(int aid, int pageNum, string query, int numOfRows, int gid)`
+#### *Description*
+This method calls the getContactsform the Database
+#### *Parameters*
+aid - An integer that contains the Account ID
+pageNum - An integer that contains the number of Pages
+query - 
+numOfRows - An integer that contains the number of Rows
+gid - An integer that contains the Group ID
+#### *Returns*
+ActionResult result which can either be a null, or Ok(contacts)
+
+### `Post(Contact cont, int aid, int gid)`
+#### *Description*
+This method calls the `addCampaign` form the Database
+#### *Parameters*
+Contact cont - An object that contains the parameters given from the Front-End
+aid - An integer that contains the Account ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, or Ok()
+
+### `multiplePost(List<Contact> contacts, int aid, int gid)`
+#### *Description*
+This method calls the `addContact` multiple times fromthe Database
+#### *Parameters*
+List<Contact> contacts - A list of integers, that contains the IDs that will be added
+aid - An integer that contains the Account ID
+gid - An integer that contains the Group ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, or Ok(), or Ok("These Contacts were not added: " + WrongCred)
+
+### `Put(Contact cont, int id)`
+#### *Description*
+This method calls the `editContact` form the Database
+#### *Parameters*
+Contact cont - An object that contains the parameters given from the Front-End
+id - An integer that contains the Account ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
+
+### `Delete(Contact cont, int id)`
+#### *Description*
+This method calls the `deleteContact` form the Database
+#### *Parameters*
+Contact cont - An object that contains the parameters given from the Front-End
+id - An integer that contains the Account ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
+
+### `multipleDelete(List<int> C, int aid)`
+#### *Description*
+This method calls the `deleteContact` multiple times form the Database
+#### *Parameters*
+List<int> C - A list of integers, that contains the IDs that will be deleted
+aid - An integer that contains the Account ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
+
 ### DBConnection.cs
 This module contains the `GET`, `POST`, `PUT` and `DELETE` Http Requests for ApiController of Accounts
 
 ### GroupsController.cs
 This module contains the `GET`, `POST`, `PUT` and `DELETE` Http Requests for ApiController of Accounts
+
+### `Get(int aid)`
+#### *Description*
+This method calls the `getAllGroups` form the Database
+#### *Parameters*
+aid - An integer that contains the Account ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok(group)
+
+### `GetContacts(int aid, int gid)`
+#### *Description*
+This method calls the `getContactsInGroup` form the Database
+#### *Parameters*
+aid - An integer that contains the Account ID
+gid - An integer that contains the Group ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok(contacts)
+
+### `Post(int aid, string gname)`
+#### *Description*
+This method calls the `addGroup` form the Database
+#### *Parameters*
+aid - An integer that contains the Account ID
+gname - A String that contains the name of the new group
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
+
+### `Put(Group gr, int aid)`
+#### *Description*
+This method calls the `editGroup` form the Database
+#### *Parameters*
+aid - An integer that contains the Account ID
+gr - An Object that contains the name and the id of the Group
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
+
+### `Delete(int gid, int aid)`
+#### *Description*
+This method calls the `deleteGroup` form the Database
+#### *Parameters*
+aid - An integer that contains the Account ID
+gid - An integer that contains the Group ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
 
 ## Email
 ## Exception

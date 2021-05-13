@@ -348,6 +348,12 @@ ActionResult result which can either be a BadRequest, either Ok()
 
 ## Email
 ## Exception
+This module contains the exceptions for the base program
+The Custom Exceptions that were used are
+* GeneralException
+* MultiplePostException
+* CampaignIsNullException
+
 ## Models
 ## Schedulers
 ## Programs.cs

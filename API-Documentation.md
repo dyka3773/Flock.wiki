@@ -27,7 +27,6 @@
 ## Controllers
 This folder contains all the Controllers for every `GET`, `POST`, `PUT` and `DELETE`, and the connection to the Database
 
-
 ### AccountsController.cs
 This module contains the `GET` Http Requests for ApiController of Accounts
 
@@ -347,6 +346,8 @@ gid - An integer that contains the Group ID
 ActionResult result which can either be a BadRequest, either Ok()
 
 ## Email
+
+
 ## Exception
 This module contains the exceptions for the base program
 The Custom Exceptions that were used are
@@ -355,6 +356,25 @@ The Custom Exceptions that were used are
 * CampaignIsNullException
 
 ## Models
+This folder contains all the Models that are used from the program
+### Account
+It contains the getters and setters for every aspect of the Accounts and the Object getBasicInfo()
+
+### BusinessPersonal
+It contains the getters and setters for every aspect of the Business Personal type of Accounts and the Object getFields()
+
+### Campaign
+It contains the getters and setters for every aspect of the Campaign and the method ToString()
+
+### Company
+It contains the getters and setters for every aspect of the Company type of Accounts and the Object getFields()
+
+### Contact
+It contains the getters and setters for every aspect of the Contact and the method ToString()
+
+### Contact
+It contains the getters and setters for every aspect of the Group
+
 ## Schedulers
 ## Programs.cs
 ## Startup.cs

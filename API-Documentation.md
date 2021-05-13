@@ -273,7 +273,31 @@ aid - An integer that contains the Account ID
 ActionResult result which can either be a BadRequest, either Ok()
 
 ### DBConnection.cs
-This module contains the `GET`, `POST`, `PUT` and `DELETE` Http Requests for ApiController of Accounts
+This module is responsible for the connection to the database
+
+### `DBConnection()`
+#### *Description*
+This method inserts into the myConnection the details that needs for the connection
+#### *Parameters*
+Nothing
+#### *Returns*
+Nothing
+
+### `MySqlConnection connect()`
+#### *Description*
+This method is responsible for the connection of the Database
+#### *Parameters*
+Nothing
+#### *Returns*
+connection
+
+### `disconnect()`
+#### *Description*
+This method is responsible for the disconnection of the Database
+#### *Parameters*
+Nothing
+#### *Returns*
+Nothing
 
 ### GroupsController.cs
 This module contains the `GET`, `POST`, `PUT` and `DELETE` Http Requests for ApiController of Accounts

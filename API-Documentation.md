@@ -271,7 +271,7 @@ aid - An integer that contains the Account ID
 #### *Returns*
 ActionResult result which can either be a BadRequest, either Ok()
 
-### DBConnection.cs
+## DBConnection.cs
 This module is responsible for the connection to the database
 
 ### `DBConnection()`
@@ -346,7 +346,7 @@ gid - An integer that contains the Group ID
 ActionResult result which can either be a BadRequest, either Ok()
 
 ## Email
-
+This folder contains `EmailService` and `mailSender` classes. These class is responsible for the variables that will be used for the emails. Here, the mail, userClient, and to which contacts the emails will be sent, are initialized
 
 ## Exception
 This folder contains the exceptions for the base program
@@ -377,5 +377,13 @@ It contains the getters and setters for every aspect of the Contact and the meth
 It contains the getters and setters for every aspect of the Group
 
 ## Schedulers
+This Folder contains the class `BackgroundEmailer`. This class is responsible for scheduling the times that the emails will be sent in the chosen contacts
+
 ## Programs.cs
+In this folder, class `EmailService` exists.
+
+### `EmailService`
+This is where the Main() exists in our program.
+
 ## Startup.cs
+This class is used for the starting of the process. From this class, the emails are being send to the emails that are given.

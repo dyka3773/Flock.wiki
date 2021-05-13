@@ -1,13 +1,13 @@
 # API Documentation
 ### Table of Content:
 - [Controllers](#Controllers)
-  - [AccountController.cs](#AccountsController.cs)
-  - [BusinessPersonalController.cs](#BusinessPersonalsController.cs)
-  - [CampaignController.cs](#CampaignsController.cs)
-  - [CompanyController.cs](#CompanysController.cs)
-  - [ContactController.cs](#ContactsController.cs)
+  - [AccountsController.cs](#AccountsController.cs)
+  - [BusinessPersonalsController.cs](#BusinessPersonalsController.cs)
+  - [CampaignsController.cs](#CampaignsController.cs)
+  - [CompanysController.cs](#CompanysController.cs)
+  - [ContactsController.cs](#ContactsController.cs)
   - [DBConnection.cs](#DBConnection.cs)
-  - [GroupController.cs](#GroupsController.cs)
+  - [GroupsController.cs](#GroupsController.cs)
 - [Email](#Email)
   - [EmailService.cs](#EmailService.cs)
 - [Exception](#Exception)
@@ -86,7 +86,7 @@ ActionResult result which can either be a BadRequest, either Ok()
 
 ### `Put(int aid, BusinessPersonal bp)`
 #### *Description*
-This method, depending on the `type` that is given from the Database, creates a `Company` or a `BusinessPersonal` type of Account
+This method calls the `editBusiness_Personal` form the Database
 #### *Parameters*
 BusinessPersonal bp - An object that contains the parameters given from the Front-End
 int aid - An integer that contains the Account ID
@@ -181,6 +181,23 @@ ActionResult result which can either be a BadRequest, either Ok()
 
 ### CompaniesController.cs
 This module contains the `POST` and `PUT` Http Requests of the ApiController for the Company type of Accounts
+
+### `Post(Company c)`
+#### *Description*
+This method calls the `addCompany` form the Database
+#### *Parameters*
+Company c - An object that contains the parameters given from the Front-End
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
+
+### `Put(int aid, Company c)`
+#### *Description*
+This method calls the `editCompany` form the Database
+#### *Parameters*
+Company c - An object that contains the parameters given from the Front-End
+int aid - An integer that contains the Account ID
+#### *Returns*
+ActionResult result which can either be a BadRequest, either Ok()
 
 ### ContactsController.cs
 This module contains the `GET`, `POST`, `PUT` and `DELETE` Http Requests for ApiController of Accounts

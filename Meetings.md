@@ -95,9 +95,9 @@
 
 12/05/2021
 
-* **TEAM SESSION 9** 
+* **TEAM SESSION 10** 
 
     * Description : TESTING έκδοσης 0.0
-    * [Session plan 9 ](https://docs.google.com/document/d/1FyGt2hC0ThFSnmQBOMMHwOyBGR134YQuqukUTOBG8Ko/edit)
+    * [Session plan 10 ](https://docs.google.com/document/d/1FyGt2hC0ThFSnmQBOMMHwOyBGR134YQuqukUTOBG8Ko/edit)
     * [Sesssion results](https://docs.google.com/document/d/1ZVsIQtCtyB-rEXOEUpcrLwjLiKA5RkK-sTOfWHnuuYI/edit)
 

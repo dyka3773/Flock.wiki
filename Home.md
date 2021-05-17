@@ -20,5 +20,5 @@ Welcome to the adopse project wiki!
 
 * [Presentation](https://drive.google.com/file/d/1ZMEbiamZg5gUnhNxJ_6Au-YCfkmvEodz)
 
-* [Front-end documentation]
+* [Front-end documentation](https://github.com/dyka3773/Flock/wiki/Front-end-docs)
 
